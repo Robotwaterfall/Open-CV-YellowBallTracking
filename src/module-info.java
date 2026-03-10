@@ -1,0 +1,9 @@
+/**
+ * 
+ */
+/**
+ * 
+ */
+module YellowBallTracking {
+	requires opencv;
+}
